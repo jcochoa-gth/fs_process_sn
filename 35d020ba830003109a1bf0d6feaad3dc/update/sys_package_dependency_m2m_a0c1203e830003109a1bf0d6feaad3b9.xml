@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">49fb2e42187232108bb255f46a373aaf</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-08 04:43:04</sys_created_on>
+        <sys_id>a0c1203e830003109a1bf0d6feaad3b9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Fund Test" source="x_1985950_fund_t_0">35d020ba830003109a1bf0d6feaad3dc</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-08 04:43:04</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>
